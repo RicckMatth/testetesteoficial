@@ -1,0 +1,44 @@
+:root {
+  --accent: #315cf5;
+}
+
+body {
+  margin: 0;
+  font: 16px system-ui;
+  background: #ffffff;
+  color: #172235;
+}
+
+main {
+  padding: 8vw;
+}
+
+small {
+  color: var(--accent);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(30px, 6vw, 72px);
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  max-width: 18ch;
+  margin: 20px 0;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+article {
+  padding: 16px;
+  background: white;
+  margin: 8px 0;
+  border-left: 4px solid var(--accent);
+}
